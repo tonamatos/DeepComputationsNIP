@@ -284,7 +284,6 @@ The paper presupposes no acquaintance with advanced topology, model theory or th
 \subsection*{A map of the classification}
 Figure~\ref{fig:map-trichotomy}, which accompanies Theorem~C, draws Theorem~B as three questions about the compactum of limits, with the algorithm that realizes each answer and, at each leaf, what tests can tell apart.
 Figure~\ref{fig:map-routes} draws the seven canonical families as patterns of the three routes, with the selected computations that realize them.
-The first figure sorts algorithms by the topology of the whole space of limits, and the second sorts selected families by the way in which they approach their limits.
 
 \begin{figure}[htbp]
 \centering
@@ -1391,13 +1390,10 @@ Second, a pair $(f,g)$ of functions on $2^{\mathbb{N}}$ is regarded as a single 
   Then there is a regular dyadic subtree $\{w_t:t\in2^{<\mathbb{N}}\}$ of $2^{<\mathbb{N}}$ such that the family $\{f_{w_t}:t\in2^{<\mathbb{N}}\}$ is equivalent to exactly one of the families $D_1,\dots,D_7$.
 \end{thm}
 
-The heptachotomy and the trichotomy answer different questions.
-The trichotomy concerns the closure of a family as a topological space, and the indexing of the family plays no role in the trichotomy.
-The heptachotomy keeps the indexing by the binary tree and classifies, after passage to a subtree, the routes by which the family approaches its limits: along a branch, or departing from the branch below or above.
 Through their closures, the seven families fall into four levels of the trichotomy~\cite[Section~4.3]{argyros2008rosenthal}.
 The closures of $D_1$ and~$D_2$ are metrizable, and those of $D_3$ and~$D_4$ are hereditarily separable and not metrizable.
 The closures of $D_6$ and~$D_7$ are first countable and not hereditarily separable, and the closure of~$D_5$ is not first countable.
-Families at the same level may therefore follow different routes, and Section~\ref{sec:hepta-realized} shows that the difference between the routes reflects a concrete feature of an algorithm.
+Families at the same level may therefore approach their limits differently, along a branch or departing from the branch below or above, and Section~\ref{sec:hepta-realized} shows that the difference reflects a concrete feature of an algorithm.
 
 The building blocks of the families $D_1,\dots,D_7$ admit a computational interpretation as primitives of binary search on $2^{\mathbb{N}}$, the space of binary expansions.
 A node $t\in2^{<\mathbb{N}}$ determines the dyadic interval $[t^\frown0^\infty,t^\frown1^\infty]$, the set of inputs that round to $t$ at precision $|t|$.
@@ -2311,9 +2307,7 @@ To our knowledge, this question remains open.
 
 \subsection{The same algorithms realize the seven canonical families}
 \label{sec:hepta-realized}
-Todorčević's trichotomy, realized in the preceding subsections, describes the space of deep computations as a whole: the trichotomy decides whether the space is metrizable and, if not, which canonical compactum the space contains.
-The heptachotomy of Argyros, Dodos and Kanellopoulos (Theorem~\ref{thm:heptachotomy}) describes instead the routes by which a family of computations indexed by the binary tree approaches its deep computations: along a branch, or departing from the branch below or above.
-In this subsection we show that the algorithms of this section realize all seven canonical families, and we compare the realizations in pairs.
+In this subsection we show that the algorithms of this section realize all seven canonical families of the heptachotomy (Theorem~\ref{thm:heptachotomy}), and we compare the realizations in pairs.
 Each comparison isolates one feature of an algorithm that decides the route, and several of these features are invisible to the trichotomy, which places the two members of a pair at the same level.
 
 The only family not yet realized is~$D_5$, whose closure is the extended Alexandroff compactification $\hat A(2^{\mathbb{N}})$.
