@@ -168,7 +168,7 @@ The computations act by continuous steps on states whose real-valued features ar
 The \emph{type} of a state records the values of all its features, and adjoining the limits of these records gives the \emph{space of types}.
 The analysis takes place on \emph{shards}, the sets of states on which each feature obeys a prescribed bound.%
 \footnote{Real-world computations take place in shards because a machine represents every quantity with finitely many digits.
-  The IEEE double-precision format, for instance, does not store any number larger in magnitude than about $1.8\cdot10^{308}$, and a computation whose quantities exceed this bound overflows instead of continuing.
+  The IEEE double-precision format, for instance, stores no number larger in magnitude than about $1.8\cdot10^{308}$, and a computation whose quantities exceed this bound overflows instead of continuing.
   A computation therefore commits in advance to a bound on the size of each quantity it handles, and the states it can reach lie in the set on which every feature obeys its bound (see Section~\ref{sec:shards}).}
 The closure of a shard in the space of types is its \emph{type shard}, which includes its limit states.
 A \emph{deep computation} is a pointwise limit of computations along an ultrafilter, and an \emph{ultracomputation} is such a limit taken after the computations have been extended to the type shards.
@@ -279,7 +279,7 @@ Finally, we pass from topology to measure, dispensing with the countability of t
 The measure-theoretic form of the theorem of Bourgain, Fremlin and Talagrand characterizes the NIP by the universal measurability of all ultracomputations on the type shards (Theorem~\ref{thm:NIP-Monte-Carlo}).
 For every Radon probability measure on a type shard and every output feature, Luzin's theorem and the Stone--Weierstrass theorem then give uniform polynomial approximation in the input features outside a set of arbitrarily small measure; we call such deep computations \emph{universally Monte Carlo computable}, and we show that, for countable sets of computations, universal Talagrand stability coincides with the NIP (Corollary~\ref{cor:NIP-Talagrand-computations}).
 
-The paper does not presuppose any acquaintance with advanced topology, model theory or the theory of computation; the necessary background is assembled in Section~\ref{sec:prelim}, beginning from undergraduate topology and measure theory.
+The paper presupposes no acquaintance with advanced topology, model theory or the theory of computation; the necessary background is assembled in Section~\ref{sec:prelim}, beginning from undergraduate topology and measure theory.
 
 \subsection*{A map of the classification}
 Figure~\ref{fig:map-trichotomy}, which accompanies Theorem~C, draws Theorem~B as three questions about the compactum of limits, with the algorithm that realizes each answer and, at each leaf, what tests can tell apart.
@@ -2840,7 +2840,7 @@ By Proposition~\ref{prop:coordinated_univ_meas}, the universal measurability of 
 We saw in Section~\ref{sec:prelim} that the NIP corresponds to relative compactness in the space of functions of Baire class~1 (see Theorems~\ref{thm:BFT}, \ref{thm:BFT2} and~\ref{thm:Generalized-BFT}).
 In Section~\ref{sec:Classification} we saw, moreover, that this correspondence extends to deep computations when the set $\mathcal{P}$ of predicates is countable (see Theorem~\ref{thm:nip-baire1def}).
 The following theorem, which holds on every Hausdorff space, characterizes the NIP in terms of universal measurability.
-Applied to the type shards, the theorem therefore does not require countability of~$\mathcal{P}$.
+Applied to the type shards, the theorem therefore requires no countability of~$\mathcal{P}$.
 
 \begin{thm}
   [Bourgain--Fremlin--Talagrand {\cite[Theorem~2F]{BFT_1978_PCompactBaire}}]
