@@ -273,7 +273,7 @@ The algorithms of Theorem~C realize all seven canonical routes (Theorem~\ref{thm
 A convergent method erases the route, and a rotation recovers the point approached.
 Bresenham's algorithm in the plane records the side from which the point is approached, and the Euclidean algorithm decides an equality against a baseline that is fixed or, in the family $\Delta_{\mathcal{C}}$, moves with the exceptional input.
 Bresenham's algorithm in space, finally, tells the two departures apart.
-The two alternatives of item~(iii) of Theorem~B are separated in exactly this way: departing from a branch on either side leads to one common limit for the family~$\Delta_{\mathcal{C}}$ and to two distinct limits for the selected iterates of Bresenham's algorithm in space (Section~\ref{sec:hepta-realized}).
+The two alternatives of Theorem~B-(iii) are separated in exactly this way: departing from a branch on either side leads to one common limit for the family~$\Delta_{\mathcal{C}}$ and to two distinct limits for the selected iterates of Bresenham's algorithm in space (Section~\ref{sec:hepta-realized}).
 
 Finally, we pass from topology to measure, dispensing with the countability of the features.
 The measure-theoretic form of the theorem of Bourgain, Fremlin and Talagrand characterizes the NIP by the universal measurability of all ultracomputations on the type shards (Theorem~\ref{thm:NIP-Monte-Carlo}).
@@ -1618,7 +1618,7 @@ Being discontinuous on the space of types~$L$, the map~$\ell$ is
 not computable in the sense of Section~\ref{sec:CCS}.
 The map~$\ell$ is nevertheless the limit of a sequence of
 computations, and the space of deep computations of the power method is countable and metrizable.
-A single test, one feature evaluated at one input, separates all these deep computations (see Proposition~\ref{prop:levels-tests}(i)).
+A single test, one feature evaluated at one input, separates all these deep computations (see Proposition~\ref{prop:levels-tests}-(i)).
 Take the input $[e_1+e_2]$ and the feature $P_{22}$.
 At the iterate $\gamma^n$ the test returns $P_{22}([\lambda_1^ne_1+\lambda_2^ne_2])=\lambda_2^{2n}/(\lambda_1^{2n}+\lambda_2^{2n})$, which decreases strictly with~$n$, and at the limit $\ell$ it returns~$0$, since $\ell([e_1+e_2])=[e_1]$.
 Distinct members of $E(L,\gamma)$ therefore return distinct values at this one test.
@@ -1774,7 +1774,7 @@ Each deep computation is nevertheless determined by countably many tests of its 
 The coordinates of the output at one fixed input~$y_0$ determine the point $R_c^\pm(y_0)$, which lies over $\pi(y_0)+c$, where $\pi\colon\mathbb{T}_{\mathcal{O}}\to\mathbb{T}$ is the natural projection, and hence determine~$c$.
 The coordinate $P_0$ at the inputs over $-c$, of which there are two when $-c\in\mathcal{O}$, then tells $R_c^+$, which sends these inputs to $0^+$, from $R_c^-$, which sends them to $0^-$, and both from an iterate, which keeps the two inputs apart.
 The iterates themselves are isolated, and finitely many tests determine each of them.
-Determination by countably many tests does not mean isolation; by Proposition~\ref{prop:levels-tests}(ii), it means that each deep computation has a countable base of neighborhoods.
+Determination by countably many tests does not mean isolation; by Proposition~\ref{prop:levels-tests}-(ii), it means that each deep computation has a countable base of neighborhoods.
 
 \begin{figure}[htbp]
   \centering
@@ -2322,7 +2322,7 @@ As before, $c$ denotes the constant map with value~$-1/\varphi$.
 \end{prop}
 
 \begin{proof}
-  The proof follows the proof of Proposition~\ref{prop:euclid-duplicate}(i), and we use the two facts recalled at its beginning.
+  The proof follows the proof of Proposition~\ref{prop:euclid-duplicate}-(i), and we use the two facts recalled at its beginning.
   Fix $\omega\in\{1,2\}^{\mathbb{N}}$, and write $\theta(\omega)=[0;a_1,a_2,\dots]$.
 
   \emph{Limits along initial segments.}
@@ -2701,7 +2701,7 @@ distinct iterates are continuous and differ at a rational point.
 Moreover, an iterate $f^n$ and a map $\ell^{\varsigma}$ differ at every rational point $x>0$ so small that $f^n(x)<f^2(\frac12)$, since $\ell^{\varsigma}$ maps $(0,1)$ into $[f^2(\frac12),f(\frac12)]$.
 Finally, two maps $\ell^{\varsigma}$ and $\ell^{\varsigma'}$ with $\varsigma\neq\varsigma'$ differ at~$\frac12$, whose orbit does not land on any periodic orbit.
 Indeed, whenever $\varsigma\not\equiv\varsigma'$ modulo~$2^m$, the points $\ell^{\varsigma}(\frac12)$ and $\ell^{\varsigma'}(\frac12)$ lie in distinct intervals of level~$m$.
-As in the proof of Proposition~\ref{prop:levels-tests}(i), the space $E([0,1],f)$ is therefore metrizable, and by Proposition~\ref{prop:cascade-tame} the CCS is $\NIP^{\mathrm{met}}$.
+As in the proof of Proposition~\ref{prop:levels-tests}-(i), the space $E([0,1],f)$ is therefore metrizable, and by Proposition~\ref{prop:cascade-tame} the CCS is $\NIP^{\mathrm{met}}$.
 The CCS is not stable, since each map $\ell^{\varsigma}$ fixes~$0$ and is discontinuous there.
 \end{rem}
 
